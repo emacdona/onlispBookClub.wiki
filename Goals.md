@@ -39,7 +39,7 @@ My plan is to use this book club as an excuse to use emacs -- at least until I g
 
 ### Literate Programming
 
-[Literate Programming](https://en.wikipedia.org/wiki/Literate_programming) is style of programming envisioned by Donald Knuth. With my current limited Knowles, the best I can summarize it is like this:
+[Literate Programming](https://en.wikipedia.org/wiki/Literate_programming) is style of programming envisioned by Donald Knuth. With my current limited knowledge, the best I can summarize it is like this:
 
 You write comments in your code explaining in plain English what it does, with the intent of using tools that can, from the same source, compile your program *or* a set of documentation describing what it does.
 
