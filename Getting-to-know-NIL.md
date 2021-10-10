@@ -56,7 +56,7 @@ But take care, since this is also true of the list `(())`, a single-element nest
         (car '(())) => NIL
         (cdr '(())) => NIL
 
-Given that NIL is a symbol, we might ask what value that symbol represents. Quite sensibly, NIL is what is known as a [constant variable](http://www.lispworks.com/documentation/HyperSpec/Body/03_abaac.htm) whose value is simply itself. That is to say, the value of the symbol `NIL` is value NIL, which can be interpreted as false or an empty list depending on the context. Despite the puzzling name "constant variable" it would certainly be troublesome if the _false_ value could be redefined:
+Given that NIL is a symbol, we might ask what value that symbol represents. Quite sensibly, NIL is what is known as a [constant variable](http://www.lispworks.com/documentation/HyperSpec/Body/03_abaac.htm) whose value is simply itself. That is to say, the value of the symbol `NIL` is the value NIL, which can be interpreted as false or an empty list depending on the context. Despite the puzzling name "constant variable" it would certainly be troublesome if the _false_ value could be redefined:
 
         nil => NIL
         (constantp nil) => T
