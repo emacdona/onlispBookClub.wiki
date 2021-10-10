@@ -66,3 +66,5 @@ While it's true that the symbol NIL and the empty list () are equivalent notatio
         (eq nil common-lisp:nil) => T
         (eq nil common-lisp:()) => debugger invoked on a SB-INT:SIMPLE-READER-ERROR
                                    illegal terminating character after a colon: #\(
+
+It requires a deeper understanding of the Lisp reader to understand that the symbolic expressions `NIL` and `()` both produce the form whose value is the symbol object whose name is NIL.
