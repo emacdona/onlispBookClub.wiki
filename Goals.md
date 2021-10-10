@@ -16,11 +16,11 @@ Besides, the open source implementations work just fine. I've played with [SBCL]
 
 [ABCL](https://common-lisp.net/project/armedbear/) sounds terribly interesting to me -- it runs on the JVM! -- but, at least to start with, I plan on using SBCL. My reason for using SBCL is that I want to *try* to use emacs, and rumor has it that SBCL offers the best emacs integration experience.
 
-If you find other implementations on the internet, feel free to check them out. However, make SURE that you're using a Common Lisp implementation! Don't make the mistake of downloading an implementation of the wrong "Lisp", eg: [Arc, Scheme, Emacs Lisp, Racket, ...](https://en.wikipedia.org/wiki/Lisp_(programming_language)) 
+If you find other implementations on the internet, feel free to check them out. However, make SURE that you're using a Common Lisp implementation! Don't make the mistake of downloading an implementation of the "wrong" Lisp, eg: [Arc, Scheme, Emacs Lisp, Racket, ...](https://en.wikipedia.org/wiki/Lisp_(programming_language)) 
 
 ### Read On Lisp
 
-The goal is to read the first 17 chapters of On Lisp by Paul Graham. Electronic versions of the book can be downloaded [here](http://www.paulgraham.com/onlisp.html). Instructions for how to obtain a printed copy can be found [here](https://www.lurklurk.org/onlisp/onlisp.html).
+The goal is to read the first 18 chapters of On Lisp by Paul Graham. Electronic versions of the book can be downloaded [here](http://www.paulgraham.com/onlisp.html). Instructions for how to obtain a printed copy can be found [here](https://www.lurklurk.org/onlisp/onlisp.html).
 
 On Lisp assumes some knowledge of Common Lisp. A good reference for filling in gaps is Practical Common Lisp by Peter Seibel, available for free [here](https://gigamonkeys.com/book/).
 
