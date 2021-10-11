@@ -17,6 +17,6 @@ Peter Seibel's book does not contain any exercises, but true to its name it cove
 ## [Common Lisp the Language](https://www.cs.cmu.edu/Groups/AI/html/cltl/cltl2.html)
 Guy L Steele’s reference on Common Lisp. It’s a thorough reference for the language. It is certainly NOT a tutorial. 
 
-From the amazon.com description:
+From the [amazon.com](https://www.amazon.com/Common-LISP-Language-Second-Steele/dp/1555580416) description:
 
 “This is the Lisp programmers' bible. If you need to know the official specification, every function defined in Common Lisp can be found in here somewhere. Anyone vaguely serious about programming in Lisp for extended periods of time should keep a copy of this book for reference. However, note that while this book is clearly written, it is not an introduction to programming in Lisp--Common Lisp: The Language only offers the language specification.”
