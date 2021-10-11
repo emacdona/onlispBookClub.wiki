@@ -3,9 +3,9 @@ The value NIL occupies a very important role in Common Lisp. In a broad sense, i
 1. NIL represents the absence of a value. As such, it is used as the sentinel value to terminate lists:
 
         [*|*]--->[*|*]--->[*|*]--->NIL
-          |        |        |
-          v        v        v
-          A        B        C
+         |        |        |
+         v        v        v
+         A        B        C
 2. Consequently, NIL is also used to represent the empty list itself: 
 
         (length '(a b c)) => 3
