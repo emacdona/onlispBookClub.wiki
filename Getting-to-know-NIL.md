@@ -24,7 +24,7 @@ The value NIL occupies a very important role in Common Lisp. In a broad sense, i
 
 To summarize what we've seen so far:
 * NIL is a symbol: `(symbolp nil) => T`
-* The name of this symbol is the string "NIL": (symbol-name nil) => "NIL"
+* The name of this symbol is the string "NIL": `(symbol-name nil) => "NIL"`
 * NIL is a list: `(listp nil) => T`
 * The symbol NIL is equivalent to the syntax for an empty list:
 
