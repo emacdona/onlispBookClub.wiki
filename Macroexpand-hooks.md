@@ -1,4 +1,6 @@
-The function [macroexpand-1](http://www.lispworks.com/documentation/HyperSpec/Body/f_mexp_.htm) takes a macro form and calls the the macro expansion function yielding the form that the macro transforms into:
+A macroexpand hook is a function that allows you to intercept the act of expanding a macro form.
+
+For example, the function [macroexpand-1](http://www.lispworks.com/documentation/HyperSpec/Body/f_mexp_.htm) takes a macro form and calls the the macro expansion function yielding the form that the macro transforms into:
 ```
 (macroexpand-1 '(when (< x 3) (format t "X is too small!~%")))
 (IF (< X 3)
